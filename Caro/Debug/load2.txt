@@ -1,0 +1,160 @@
+void GameLoop(const string& name) {
+    int cntx = 0, cntwinx = 0;
+    int cnto = 0, cntwino = 0;
+    StartGame(name);
+    //--------------------------------------------------------------------------------------------------------------------------
+   /* string name_file;
+    int c = 2;
+    load_file_game(c,cnto, cntx, cntwinx, cntwino, _TURN,name_file, _A);
+    RenderBoard();
+    showXO();*/
+
+    //--------------------------------------------------------------------------------------------------------------------------
+    vector<pair<int, int>> winningCoords;
+    while (true) {
+        
+        //cout quan x
+        GotoXY(76, 12);
+        cout << cntx;
+        GotoXY(76, 13);
+        cout << cntwinx;
+        //cout quan o
+        GotoXY(109, 12);
+        cout << cnto;
+        GotoXY(109, 13);
+        cout << cntwino;
+
+        GotoXY(_X, _Y);
+
+        _COMMAND = toupper(_getch());
+        //------------------------------------------------------------------------------------------------------------------------
+        if (_COMMAND == 'J') {
+            if (check_n_file()) {
+                string a = " ";
+                box(10, 10, 10, 3, 5, 240, a);
+                GotoXY(10, 10);
+                setColor(2, 14);
+                cout << "nhap ten can luu ";
+                string name_file;
+                //cin.ignore();
+                getline(cin, name_file);
+                save_file_game(cnto, cntx, cntwinx, cntwino, _TURN, name_file, _A);
+            }
+            else {
+                
+                GotoXY(10, 10);
+                setColor(2, 14);
+                cout << "khong the luu them";
+                Sleep(1000);
+            }
+            ExitGame();
+            return;
+        }
+     
+          //----------------------------------------------------------------------------------------------------------------------------
+        if (_COMMAND == 27) {  // ESC to exit
+            ExitGame();
+            return;
+        }
+        else if (_COMMAND == 'A'||_COMMAND==75) MoveLeft();
+        else if (_COMMAND == 'W' || _COMMAND == 72) MoveUp();
+        else if (_COMMAND == 'S' || _COMMAND == 80) MoveDown();
+        else if (_COMMAND == 'D' || _COMMAND == 77) MoveRight();
+        else if (_COMMAND == 'R') StartGame(name);
+       
+        else if (_COMMAND == 13||_COMMAND==' ') {  // Enter key to mark the board
+            int player = CheckBoard(_X, _Y);
+            if (player != 0) {
+                // Set color based on player
+                setColor((player == -1) ? 9 : 12, 15); // Blue for X, Red for O
+                cout << (player == -1 ? 'X' : 'O');
+                if (player != -1) {
+                    cnto++;
+                    setColor(9, 15);
+                    GotoXY(66, 15);
+                    cout << u8"██╗  ██╗";
+                    GotoXY(66, 16);
+                    cout << u8"╚██╗██╔╝";
+                    GotoXY(66, 17);
+                    cout << u8" ╚███╔╝ ";
+                    GotoXY(66, 18);
+                    cout << u8" ██╔██╗ ";
+                    GotoXY(66, 19);
+                    cout << u8"██╔╝ ██╗";
+                    GotoXY(66, 20);
+                    cout << u8"╚═╝  ╚═╝";
+                    setColor(7, 15);
+
+                    GotoXY(98, 15);
+                    cout << u8" ██████╗ ";
+                    GotoXY(98, 16);
+                    cout << u8"██╔═══██╗";
+                    GotoXY(98, 17);
+                    cout << u8"██║   ██║";
+                    GotoXY(98, 18);
+                    cout << u8"██║   ██║";
+                    GotoXY(98, 19);
+                    cout << u8"╚██████╔╝";
+                    GotoXY(98, 20);
+                    cout << u8" ╚═════╝ ";
+                }
+                else {
+                    cntx++;
+                    setColor(12, 15);
+                    GotoXY(98, 15);
+                    cout << u8" ██████╗ ";
+                    GotoXY(98, 16);
+                    cout << u8"██╔═══██╗";
+                    GotoXY(98, 17);
+                    cout << u8"██║   ██║";
+                    GotoXY(98, 18);
+                    cout << u8"██║   ██║";
+                    GotoXY(98, 19);
+                    cout << u8"╚██████╔╝";
+                    GotoXY(98, 20);
+                    cout << u8" ╚═════╝ ";
+                    setColor(7, 15);
+
+                    GotoXY(66, 16);
+                    GotoXY(66, 15);
+                    cout << u8"██╗  ██╗";
+                    GotoXY(66, 16);
+                    cout << u8"╚██╗██╔╝";
+                    GotoXY(66, 17);
+                    cout << u8" ╚███╔╝ ";
+                    GotoXY(66, 18);
+                    cout << u8" ██╔██╗ ";
+                    GotoXY(66, 19);
+                    cout << u8"██╔╝ ██╗";
+                    GotoXY(66, 20);
+                    cout << u8"╚═╝  ╚═╝";
+                }
+                // Reset color
+                GotoXY(_X, _Y);
+                // Check for win and apply blinking effect if won
+                if (CheckWin(player, winningCoords)) {
+                    BlinkWinningLine(winningCoords, player);
+                    GotoXY(0, BOARD_SIZE * 2 + 2);
+                    printf("Nguoi choi %s da thang!\n", player == -1 ? "X" : "O");
+                    if (player == -1)  cntwinx++;
+                    else {
+                        cntwino++;
+                    }
+                    cntx = 0;
+                    cnto = 0;
+                    cout << "Ban co muon tiep tuc khong? (y/n): ";
+                    if (_getch() == 'y') {
+                        StartGame(name);
+                    }
+                    else {
+                        ExitGame();
+                        return;
+                    }
+                }
+                // Switch turn after valid move
+                _TURN = !_TURN;
+            }
+        }
+        setColor(0, 15);
+    }
+}

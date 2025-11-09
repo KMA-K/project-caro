@@ -1,0 +1,307 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\artInSetting">
+      <UniqueIdentifier>{1492b269-15f3-4a3c-b695-df0ade1ecdb4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\artInAbout">
+      <UniqueIdentifier>{d68ac6be-d557-47b9-ae0a-70f0dc95d6e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\artInHelp">
+      <UniqueIdentifier>{76838d10-8e77-47ee-a9b4-cb9033329fb1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\artInGame">
+      <UniqueIdentifier>{a78353a5-db84-4be7-a340-4eb31966dd07}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\artInMenu">
+      <UniqueIdentifier>{dc3cc302-06c8-421a-b8d3-c62760d0bfb9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Help, Setting, About">
+      <UniqueIdentifier>{a9fc8b09-7832-4e78-b075-4bd0e302e740}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Utility, Fmod, Load">
+      <UniqueIdentifier>{4eaeb8cc-a909-4981-884f-47c0cd1cd810}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Utility, Fmod, Load\fileLoad">
+      <UniqueIdentifier>{7b4fecc8-3321-48bc-926f-3e3e13dfb678}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Option, inGame, selectChar">
+      <UniqueIdentifier>{a2023627-c093-4756-9e4c-eb7927a64d67}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\artInSelection">
+      <UniqueIdentifier>{88b52928-6ec3-48bf-a2be-e1d764cc3585}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="menu.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="about.cpp">
+      <Filter>Source Files\Help, Setting, About</Filter>
+    </ClCompile>
+    <ClCompile Include="help.cpp">
+      <Filter>Source Files\Help, Setting, About</Filter>
+    </ClCompile>
+    <ClCompile Include="setting.cpp">
+      <Filter>Source Files\Help, Setting, About</Filter>
+    </ClCompile>
+    <ClCompile Include="utility.cpp">
+      <Filter>Source Files\Utility, Fmod, Load</Filter>
+    </ClCompile>
+    <ClCompile Include="fmod.cpp">
+      <Filter>Source Files\Utility, Fmod, Load</Filter>
+    </ClCompile>
+    <ClCompile Include="effectWin.cpp">
+      <Filter>Source Files\Option, inGame, selectChar</Filter>
+    </ClCompile>
+    <ClCompile Include="option.cpp">
+      <Filter>Source Files\Option, inGame, selectChar</Filter>
+    </ClCompile>
+    <ClCompile Include="loadVer2.cpp">
+      <Filter>Source Files\Utility, Fmod, Load</Filter>
+    </ClCompile>
+    <ClCompile Include="selectChar.cpp">
+      <Filter>Source Files\Option, inGame, selectChar</Filter>
+    </ClCompile>
+    <ClCompile Include="ingame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ingame.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="menu.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="utility.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="effectWin.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="setting.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="about.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="fmod.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="help.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="option.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="loadVer2.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="selectChar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="water.txt">
+      <Filter>Source Files\artInGame</Filter>
+    </Text>
+    <Text Include="fire.txt">
+      <Filter>Source Files\artInGame</Filter>
+    </Text>
+    <Text Include="Text.txt">
+      <Filter>Source Files\artInHelp</Filter>
+    </Text>
+    <Text Include="redcar.txt">
+      <Filter>Source Files\artInMenu</Filter>
+    </Text>
+    <Text Include="bluecar.txt">
+      <Filter>Source Files\artInMenu</Filter>
+    </Text>
+    <Text Include="redflag.txt">
+      <Filter>Source Files\artInMenu</Filter>
+    </Text>
+    <Text Include="blueflag.txt">
+      <Filter>Source Files\artInMenu</Filter>
+    </Text>
+    <Text Include="CARO.txt">
+      <Filter>Source Files\artInMenu</Filter>
+    </Text>
+    <Text Include="BOT.txt">
+      <Filter>Source Files\artInMenu</Filter>
+    </Text>
+    <Text Include="PVP.txt">
+      <Filter>Source Files\artInMenu</Filter>
+    </Text>
+    <Text Include="volume1.txt">
+      <Filter>Source Files\artInSetting</Filter>
+    </Text>
+    <Text Include="volume2.txt">
+      <Filter>Source Files\artInSetting</Filter>
+    </Text>
+    <Text Include="volume3.txt">
+      <Filter>Source Files\artInSetting</Filter>
+    </Text>
+    <Text Include="volumeMute.txt">
+      <Filter>Source Files\artInSetting</Filter>
+    </Text>
+    <Text Include="boardSetting.txt">
+      <Filter>Source Files\artInSetting</Filter>
+    </Text>
+    <Text Include="mushroom.txt">
+      <Filter>Source Files\artInAbout</Filter>
+    </Text>
+    <Text Include="heart.txt">
+      <Filter>Source Files\artInAbout</Filter>
+    </Text>
+    <Text Include="whale.txt">
+      <Filter>Source Files\artInAbout</Filter>
+    </Text>
+    <Text Include="star.txt">
+      <Filter>Source Files\artInAbout</Filter>
+    </Text>
+    <Text Include="frog.txt">
+      <Filter>Source Files\artInAbout</Filter>
+    </Text>
+    <Text Include="Text1.txt">
+      <Filter>Source Files\artInHelp</Filter>
+    </Text>
+    <Text Include="xuongRong.txt">
+      <Filter>Source Files\artInHelp</Filter>
+    </Text>
+    <Text Include="meoGiangSinh.txt">
+      <Filter>Source Files\artInHelp</Filter>
+    </Text>
+    <Text Include="meo.txt">
+      <Filter>Source Files\artInHelp</Filter>
+    </Text>
+    <Text Include="amongusRed.txt">
+      <Filter>Source Files\artInHelp</Filter>
+    </Text>
+    <Text Include="loadver1.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="loadver2.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="loadver3.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="loadver4.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="loadver5.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="loadver6.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="loadver7.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="loadver8.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="loadver9.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="dongho.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="num1.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="num0.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="num2.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="num3.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="num4.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="num5.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="num6.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="num7.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="num8.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="num9.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="optimusPrime.txt">
+      <Filter>Source Files\artInSelection</Filter>
+    </Text>
+    <Text Include="robot1.txt">
+      <Filter>Source Files\artInSelection</Filter>
+    </Text>
+    <Text Include="robot2.txt">
+      <Filter>Source Files\artInSelection</Filter>
+    </Text>
+    <Text Include="robot3.txt">
+      <Filter>Source Files\artInSelection</Filter>
+    </Text>
+    <Text Include="robot4.txt">
+      <Filter>Source Files\artInSelection</Filter>
+    </Text>
+    <Text Include="robot5.txt">
+      <Filter>Source Files\artInSelection</Filter>
+    </Text>
+    <Text Include="robot6.txt">
+      <Filter>Source Files\artInSelection</Filter>
+    </Text>
+    <Text Include="robot7.txt">
+      <Filter>Source Files\artInSelection</Filter>
+    </Text>
+    <Text Include="robot8.txt">
+      <Filter>Source Files\artInSelection</Filter>
+    </Text>
+    <Text Include="nameFile.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="background.txt">
+      <Filter>Source Files\Utility, Fmod, Load\fileLoad</Filter>
+    </Text>
+    <Text Include="contro.txt">
+      <Filter>Source Files\artInSetting</Filter>
+    </Text>
+    <Text Include="trang.txt">
+      <Filter>Source Files\artInSetting</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="C:\Users\Admin\Downloads\move (1).wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="Debug\pianos-by-jtwayne-7-174717.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="..\adowload\flat-8-bit-gaming-music-instrumental-211547.mp3">
+      <Filter>Resource Files</Filter>
+    </Media>
+  </ItemGroup>
+</Project>
